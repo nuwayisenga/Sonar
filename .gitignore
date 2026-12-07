@@ -1,0 +1,13 @@
+# Data: never commit the hospital's extract
+*.xlsx
+*.xls
+*.csv
+data/
+
+# Python / tooling
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
