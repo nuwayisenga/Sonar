@@ -18,15 +18,22 @@ st.markdown("""
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap');
 html, body, .stApp, .stMarkdown, button, input, label, textarea { font-family: 'Instrument Sans', sans-serif; }
+/* Projector-friendly sizing: scale everything rem-based (most of Streamlit) up by 40% */
+html { font-size: 140%; }
+[data-testid="stSidebar"][aria-expanded="true"] { min-width: 26rem; }
+[data-testid="stSidebar"][aria-expanded="false"] { min-width: 0 !important; width: 0 !important; }
+[data-testid="stMainBlockContainer"], .block-container { max-width: 100% !important; }
+[data-testid="stTab"] p, button[role="tab"] p { font-size: 1.1rem; }
+[data-testid="stCaptionContainer"], .stCaption { font-size: 1rem !important; }
 h1, h2, h3 { letter-spacing: -0.01em; }
 .rec { border-left: 10px solid var(--rail); background: #F2F7F8; color: #0F2A33;
        padding: 1.1rem 1.4rem; border-radius: 4px; margin-bottom: 0.8rem; }
-.rec .head { font-size: 1.7rem; font-weight: 700; line-height: 1.2; }
-.rec .status { font-size: 0.95rem; margin-top: 0.25rem; font-weight: 600; color: var(--statuscolor); }
+.rec .head { font-size: 1.9rem; font-weight: 700; line-height: 1.2; }
+.rec .status { font-size: 1.1rem; margin-top: 0.25rem; font-weight: 600; color: var(--statuscolor); }
 .rec ul { margin: 0.7rem 0 0 1.1rem; padding: 0; }
 .rec li { margin-bottom: 0.25rem; }
 .banner { background: #FFF6E5; color: #5C3B00; border: 1px solid #E6C27A; padding: 0.6rem 0.9rem;
-          border-radius: 4px; font-size: 0.92rem; margin-bottom: 1rem; }
+          border-radius: 4px; font-size: 1.00rem; margin-bottom: 1rem; }
 </style>
 """, unsafe_allow_html=True)
 
